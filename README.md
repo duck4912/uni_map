@@ -1,7 +1,6 @@
 
 # UniMap - Indoor Navigation System 🏢📍
-![App Demo](<img width="1500" height="1215" alt="image" src="https://github.com/user-attachments/assets/2a0cd801-3c23-414d-b8f0-840216505321" />
-)
+
 **UniMap** is an interactive web application designed for indoor navigation within university buildings, specifically tailored for the building at **Armii Krajowej 13/15**. The system enables users to calculate and visualize the shortest paths between rooms, offices, and service points across multiple floors.
 
 ## 🚀 Features
